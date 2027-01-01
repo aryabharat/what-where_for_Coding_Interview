@@ -56,6 +56,7 @@ Where to Hunt :eye_speech_bubble:
 - [hackerearth](https://www.hackerearth.com/) Many companies conduct their hiring contest here, just check & participate regularly.
 - [Techgig](https://www.techgig.com/jobs) Many companies post their jobs here + Techgig also host many contests regularly.
 - [Geektrust](https://www.geektrust.in/) Solve any one Geektrust challenge to bypass coding rounds with multiple companies.
+- [FreshRemoteRoles](https://freshremoteroles.com/remote-engineering-jobs) Find fully remote engineering jobs checked before listing and apply on the company’s careers page.
 - **Companies Careers page** Every company have careers sections on their websites which have a list of all the jobs offers by the company.
 - **Careers Fair's** Nowadays organizations host Careers fairs where many companies come with job vacancies.
 
